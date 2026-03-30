@@ -1,0 +1,63 @@
+:root {
+  --bg-black: #080808;
+  --bg-white: #f8f8f8;
+  --text-white: #ffffff;
+  --text-dark: #121212;
+  --accent-gold: #d4af37;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", sans-serif;
+  --spacing-unit: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Prevent horizontal overflow on mobile */
+  width: 100%;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Mobile-First Section Padding */
+section {
+  padding: calc(var(--spacing-unit) * 4) calc(var(--spacing-unit) * 1.5);
+}
+
+/* Desktop Padding */
+@media (min-width: 768px) {
+  section {
+    padding: calc(var(--spacing-unit) * 8) calc(var(--spacing-unit) * 4);
+  }
+}
+
+/* Custom Scrollbar (Hidden on mobile for cleaner look) */
+@media (min-width: 768px) {
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-black);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 3px;
+  }
+}
